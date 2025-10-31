@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Registration | Hospital Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hospital Management System</h1>
+    <nav>
+      <a href="index.html">Register</a>
+      <a href="appointment.html">Book Appointment</a>
+      <a href="viewdata.html">View Data</a>
+      <a href="bill.html">View Bill</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Patient Registration</h2>
+      <form id="registerForm">
+        <input type="text" id="patientName" placeholder="Enter Patient Name" required>
+        <input type="email" id="patientEmail" placeholder="Enter Email" required>
+        <button type="submit">Register</button>
+      </form>
+      <p id="registerMsg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Hospital Management System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
